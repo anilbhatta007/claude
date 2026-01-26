@@ -1,0 +1,42 @@
+# Remitly Automation - User Data
+# Fill in each field below. Lines starting with # are comments and ignored.
+# Do NOT add quotes around values.
+
+# --- Account Login ---
+email = your_email@example.com
+password = your_password_here
+
+# --- Transfer Details ---
+# Country to send money to (e.g., India, Philippines, Mexico, Pakistan, etc.)
+send_to_country = India
+
+# Amount to send in CAD
+amount_to_send = 100
+
+# Delivery method: bank_deposit | mobile_wallet | cash_pickup
+delivery_method = bank_deposit
+
+# Payment method: interac | debit_card | credit_card
+payment_method = interac
+
+# --- Sender Details ---
+sender_first_name = John
+sender_last_name = Doe
+sender_address = 123 Main Street
+sender_city = Toronto
+sender_province = Ontario
+sender_postal_code = M5V 1A1
+sender_phone = 4161234567
+sender_date_of_birth = 1990-01-15
+
+# --- Receiver Details ---
+receiver_first_name = Jane
+receiver_last_name = Doe
+receiver_phone = 9876543210
+# For bank deposit: account number / IFSC (India) etc.
+receiver_account_number = 1234567890
+receiver_bank_code = SBIN0001234
+
+# --- Interac e-Transfer ---
+# The email Interac will use to send/receive
+interac_email = your_interac_email@example.com
